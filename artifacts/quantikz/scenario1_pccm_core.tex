@@ -1,0 +1,8 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{quantikz}
+\begin{document}
+\begin{quantikz}[row sep=0.40cm, column sep=0.36cm]
+\lstick{Alice} & \gate{R_X(\pi/2)} & \ctrl{1} & \gate{R_Y(-\pi)} & \gate{R_X(-\pi/2)} & \qw & \slice{basis\;reveal} & \qw \\
+\lstick{Eve}   & \gate{R_Y(\pi/2)} & \targ{}  & \gate{R_X(-\pi/2)} & \qw & \gate{H^{b_E}} & \qw
+\end{quantikz}
+\end{document}

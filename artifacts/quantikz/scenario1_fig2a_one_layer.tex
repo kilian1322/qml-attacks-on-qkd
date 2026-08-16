@@ -1,0 +1,8 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{quantikz}
+\begin{document}
+\begin{quantikz}[row sep=0.40cm, column sep=0.34cm]
+\lstick{$q_0$} & \gate{R_X(0.31)} & \gate{R_Y(-0.52)} & \gate{R_Z(0.77)} & \ctrl{1} & \qw \\
+\lstick{$q_1$} & \gate{R_X(-0.44)} & \gate{R_Y(0.63)} & \gate{R_Z(-0.28)} & \targ{} & \qw
+\end{quantikz}
+\end{document}

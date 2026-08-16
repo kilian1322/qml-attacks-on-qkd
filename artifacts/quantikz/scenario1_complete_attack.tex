@@ -1,0 +1,8 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{quantikz}
+\begin{document}
+\begin{quantikz}[row sep=0.40cm, column sep=0.29cm]
+\lstick{Alice} & \gate{R_X(0.31)} & \gate{R_Y(-0.52)} & \gate{R_Z(0.77)} & \ctrl{1} & \gate{R_X(0.55)} & \gate{R_Y(-0.71)} & \gate{R_Z(0.39)} & \ctrl{1} & \qw & \slice{Delayed\;V(\Lambda)} & \qw \\
+\lstick{Eve}   & \gate{R_X(-0.44)} & \gate{R_Y(0.63)} & \gate{R_Z(-0.28)} & \targ{} & \gate{R_X(-0.22)} & \gate{R_Y(0.84)} & \gate{R_Z(-0.47)} & \targ{} & \gate{R_X(0.46)} & \gate{R_Y(-0.33)} & \gate{R_Z(0.71)}
+\end{quantikz}
+\end{document}
